@@ -1,0 +1,47 @@
+<svg viewBox="0 0 200 200"
+  xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Orange background gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F58242"/>
+      <stop offset="100%" stop-color="#CE4108"/>
+    </linearGradient>
+
+    <!-- Cream tag gradient: almost white top-left → warm off-white bottom-right -->
+    <linearGradient id="tagGrad" x1="30" y1="60" x2="174" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#EDE5D8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon card background -->
+  <rect width="200" height="200" rx="44" fill="url(#bgGrad)"/>
+
+  <!-- Faint inner vignette for warmth -->
+  <radialGradient id="vigGrad" cx="35%" cy="30%" r="80%">
+    <stop offset="0%" stop-color="rgba(255,255,255,0.55)"/>
+    <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+  </radialGradient>
+  <rect width="200" height="200" rx="44" fill="url(#vigGrad)"/>
+
+  <!-- Price tag group, rotated -16° around icon centre -->
+  <g transform="rotate(-16, 100, 100)">
+
+    <!-- Tag body: rounded-left rect with right-pointing chevron -->
+    <path d="M 46,60
+         L 150,60
+         L 174,100
+         L 150,140
+         L 46,140
+         Q 30,140 30,124
+         L 30,76
+         Q 30,60 46,60 Z" fill="url(#tagGrad)" stroke="rgba(200,80,10,0.18)" stroke-width="2.5"/>
+
+    <!-- String hole -->
+    <circle cx="52" cy="100" r="13" fill="#DF6825"/>
+    <circle cx="52" cy="100" r="13" fill="none" stroke="rgba(0,0,0,0.10)" stroke-width="1.6"/>
+    <!-- Tiny inner highlight on hole -->
+    <circle cx="49" cy="97" r="4" fill="rgba(255,255,255,0.25)"/>
+
+  </g>
+</svg>

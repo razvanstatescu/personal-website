@@ -34,6 +34,21 @@ export const featuredProjects: Project[] = [
       "Smart shopping lists with ingredient grouping",
     ],
   },
+  {
+    name: "Perqly",
+    tagline: "Every startup perk, one search away",
+    description:
+      "A searchable directory of 200+ verified startup credits, discounts, and programs — AWS, Google Cloud, OpenAI, Stripe and more — in one place.",
+    url: "https://perqly.xyz",
+    status: "live",
+    category: "SaaS / Startup Tools",
+    icon: "/perqly.svg",
+    features: [
+      "200+ verified startup perks in one directory",
+      "Search across AWS, Google Cloud, OpenAI, Stripe and more",
+      "One subscription unlocks thousands in credits and discounts",
+    ],
+  },
 ];
 
 export const otherProjects: Project[] = [
