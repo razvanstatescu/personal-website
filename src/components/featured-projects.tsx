@@ -33,9 +33,9 @@ export function FeaturedProjects() {
           ))}
         </div>
 
-        {/* Past projects */}
+        {/* Other projects */}
         <h3 className="mt-12 text-xl font-semibold text-text-secondary">
-          Past projects
+          Other projects
         </h3>
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {otherProjects.map((project, i) => (
