@@ -37,8 +37,9 @@ export function Hero() {
             style={{ animationDelay: "300ms" }}
           >
             I build and ship AI-powered apps and SaaS products from idea to
-            launch. Most recently Preplo — winner of RevenueCat&apos;s Shipyard
-            Creator Contest 2026. Currently building in public.
+            launch. 4× first-place hackathon winner in the past year, most
+            recently with Just Add at RevenueCat&apos;s Shipaton 2026. Currently
+            building in public.
           </p>
 
           {/* Socials + CTA */}

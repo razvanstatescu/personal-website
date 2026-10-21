@@ -3,7 +3,8 @@
 import { useEffect, useState, useCallback } from "react";
 
 const phrases = [
-  "founder & indie hacker",
+  "product engineer",
+  "4× hackathon winner",
   "building in public",
   "shipped to the app store",
   "react native + nestjs",

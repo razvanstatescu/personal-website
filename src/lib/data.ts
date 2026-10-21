@@ -45,11 +45,28 @@ export const featuredProjects: Project[] = [
     icon: "/justadd.png",
     appStoreUrl:
       "https://apps.apple.com/us/app/just-add-round-out-your-plate/id6804743234",
+    highlight: "RevenueCat Shipaton 2026 Winner",
     features: [
       "Describe a meal in plain words, get a balanced plate back",
       "Suggestions that add to your food instead of replacing it",
       "Shopping list built from what you actually plan to eat",
       "No calorie counting, no logging, no scores",
+    ],
+  },
+  {
+    name: "Duskwatch",
+    tagline: "Know what broke, and whether it can wait",
+    description:
+      "An iPhone app for on-call engineers running on DigitalOcean. When an alert fires, it shows what failed, when, and the likely cause in about 30 seconds, so you can act from your phone instead of a control panel.",
+    url: "https://duskwatch.app",
+    status: "coming-soon",
+    category: "Mobile App / DevOps",
+    icon: "/duskwatch.svg",
+    features: [
+      "18 alert types across droplets, databases, Kubernetes and billing",
+      "Face ID-guarded actions: reboot, power cycle, rollback, restart",
+      "Live Activities on the Lock Screen and Dynamic Island",
+      "Live log tailing for App Platform",
     ],
   },
   {
@@ -98,6 +115,103 @@ export const otherProjects: Project[] = [
     url: "https://coinfever.app",
     status: "live",
     category: "Web3 / Gaming",
+  },
+];
+
+export interface Award {
+  event: string;
+  organizer: string;
+  date: string;
+  track: string;
+  /** size of the competing field, as reported by the organizer */
+  field: string;
+  announcementUrl: string;
+  project: {
+    name: string;
+    tagline: string;
+    description: string;
+    url: string;
+    icon: string;
+    /** background of the logo tile, tuned per logo */
+    iconBg: string;
+    /** defaults to filling the tile, for full-bleed app icons */
+    iconClassName?: string;
+  };
+}
+
+/** First-place hackathon wins, newest first. */
+export const awards: Award[] = [
+  {
+    event: "Shipaton 2026",
+    organizer: "RevenueCat",
+    date: "Oct 2026",
+    track: "Influencer Award · Nutrition & Healthy Eating",
+    field: "3,985 projects",
+    announcementUrl:
+      "https://www.revenuecat.com/blog/company/shipaton-2026-winners",
+    project: {
+      name: "Just Add",
+      tagline: "Make any meal more filling, without counting a thing",
+      description:
+        "Describe what you're eating and get one or two additions that round out the plate. Judges singled out the dinner-host mode, which plans around everyone's preferences and allergies.",
+      url: "https://justadd.app",
+      icon: "/justadd.png",
+      iconBg: "bg-white",
+    },
+  },
+  {
+    event: "Sui Overflow 2026",
+    organizer: "Sui",
+    date: "Aug 2026",
+    track: "Walrus Track",
+    field: "747 projects · 58 countries",
+    announcementUrl: "https://www.sui.io/blog/sui-overflow-2026-winners",
+    project: {
+      name: "Kraterion",
+      tagline: "A runtime for agents you can audit",
+      description:
+        "Records every agent run as a replayable, tamper-evident trail on S3-compatible storage you own. Built on Walrus, Seal and Sui.",
+      url: "https://kraterion.com",
+      icon: "/kraterion.svg",
+      iconBg: "bg-[#f7f3ea]",
+      iconClassName: "h-8 w-8",
+    },
+  },
+  {
+    event: "Shipyard Creator Contest 2026",
+    organizer: "RevenueCat",
+    date: "Mar 2026",
+    track: "Eitan Bernath's Brief",
+    field: "900+ builders",
+    announcementUrl:
+      "https://www.revenuecat.com/blog/company/shipyard-2026-winners",
+    project: {
+      name: "Preplo",
+      tagline: "Turn cooking videos into real recipes",
+      description:
+        "Paste a YouTube, TikTok or Instagram link and get a structured recipe with quantities, timestamped steps, cost estimates and nutrition.",
+      url: "https://preplo.app",
+      icon: "/preplo.jpg",
+      iconBg: "bg-white",
+    },
+  },
+  {
+    event: "Haulout Hackathon",
+    organizer: "Walrus",
+    date: "Dec 2025",
+    track: "Data Economy & Marketplaces",
+    field: "Hundreds of entries · 27 countries",
+    announcementUrl: "https://walrus.xyz/blog/haulout-hackathon-winners-2025/",
+    project: {
+      name: "Storewave",
+      tagline: "Turn wasted storage capacity into instant savings",
+      description:
+        "A marketplace for unused Walrus storage. It finds the cheapest capacity for the size and duration you need, and lets anyone buy and sell storage allocations.",
+      url: "https://storewave.xyz",
+      icon: "/storewave.png",
+      iconBg: "bg-[#0b1d2a]",
+      iconClassName: "h-7 w-7",
+    },
   },
 ];
 

@@ -1,6 +1,7 @@
 import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { About } from "@/components/about";
+import { Awards } from "@/components/awards";
 import { FeaturedProjects } from "@/components/featured-projects";
 import { TechStack } from "@/components/tech-stack";
 import { Community } from "@/components/community";
@@ -27,6 +28,7 @@ export default function Home() {
 
         <About />
         <Divider />
+        <Awards />
 
         {/* Projects sit on a surface band */}
         <FeaturedProjects />

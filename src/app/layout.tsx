@@ -16,18 +16,18 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://statescu.net"),
   title: {
-    default: "Razvan Statescu — Founder & Indie Hacker",
+    default: "Razvan Statescu — Product Engineer",
     template: "%s | Razvan Statescu",
   },
   description:
-    "Founder and indie hacker building products from zero to launch. Shipping AI-powered apps and SaaS products end to end. Winner of RevenueCat's Shipyard Creator Contest 2026. Building in public.",
+    "Product engineer taking apps and SaaS products from idea to launch, for clients and for myself. 4× first-place hackathon winner in the past year, including RevenueCat Shipaton 2026 and Sui Overflow 2026.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Razvan Statescu — Founder & Indie Hacker",
+    title: "Razvan Statescu — Product Engineer",
     description:
-      "Founder and indie hacker shipping AI-powered apps and SaaS products end to end. Building in public.",
+      "Product engineer shipping apps and SaaS products end to end. 4× first-place hackathon winner.",
     url: "https://statescu.net",
     siteName: "Razvan Statescu",
     locale: "en_US",
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Razvan Statescu — Founder & Indie Hacker",
+    title: "Razvan Statescu — Product Engineer",
     description:
-      "Founder and indie hacker shipping AI-powered apps and SaaS products end to end. Building in public.",
+      "Product engineer shipping apps and SaaS products end to end. 4× first-place hackathon winner.",
     creator: "@StatescuRazvan",
   },
   robots: {
@@ -60,15 +60,15 @@ const jsonLd = {
   name: "Razvan Statescu",
   url: "https://statescu.net",
   image: "https://statescu.net/headshot.jpg",
-  jobTitle: "Founder & Indie Hacker",
+  jobTitle: "Product Engineer",
   description:
-    "Founder and indie hacker building products from zero to launch. Shipping AI-powered apps and SaaS products end to end. Winner of RevenueCat's Shipyard Creator Contest 2026. Building in public.",
+    "Product engineer taking apps and SaaS products from idea to launch, for clients and for myself. 4× first-place hackathon winner in the past year, including RevenueCat Shipaton 2026 and Sui Overflow 2026.",
   sameAs: [
     "https://x.com/StatescuRazvan",
     "https://www.linkedin.com/in/razvanstatescu/",
   ],
   knowsAbout: [
-    "Indie Hacking",
+    "Product Engineering",
     "React",
     "React Native",
     "TypeScript",
@@ -76,6 +76,8 @@ const jsonLd = {
     "AI",
     "SaaS",
     "Mobile Apps",
+    "Web3",
+    "Hackathons",
     "Full Stack Development",
     "Build in Public",
     "Startups",

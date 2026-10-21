@@ -34,12 +34,12 @@ const journey = [
       "Co-founded a Web3 studio as the technical lead \u2014 owned all architecture and engineering decisions across our own products (Inkray, CoinDrip) and client projects. Also ran 10 developer bootcamps, co-organised hackathons, and created open-source tools and technical content.",
   },
   {
-    year: "2026",
-    title: "Preplo",
-    desc: "AI app, shipped solo",
+    year: "Now",
+    title: "Product Engineer",
+    desc: "Freelance + my own apps",
     active: true,
     detail:
-      "AI-powered iOS app that extracts recipes from cooking videos. Solo build: React Native, NestJS, AI pipeline. RevenueCat Shipyard 2026 Winner.",
+      "Freelance product engineering for clients, plus my own apps: Preplo, Just Add and Duskwatch. 4× first-place hackathon winner in the past year.",
   },
 ];
 
@@ -79,25 +79,40 @@ export function About() {
 
         <div className="mt-6 space-y-4 text-lg leading-relaxed text-text-secondary">
           <p>
-            I&apos;m a founder and indie hacker with close to a decade of
-            experience building and shipping software — from architecture to App
-            Store. I&apos;ve freelanced, co-founded companies, and built
-            products solo. I love writing code and staying deep in the technical
-            details.
+            I&apos;m a product engineer with close to a decade of experience
+            taking software from idea to App Store. These days I split my time
+            between freelance work, helping teams design, build and ship their
+            products end to end, and building apps of my own. If you need
+            someone to own a product from first commit to launch,{" "}
+            <a
+              href="#contact"
+              className="text-accent underline decoration-accent/30 underline-offset-2 transition-colors hover:decoration-accent"
+            >
+              let&apos;s talk
+            </a>
+            .
           </p>
           <p>
-            Most recently I built Preplo, an AI-powered cooking companion —
-            solo, end to end: React Native frontend, NestJS backend, AI
-            pipeline, App Store launch. It won the RevenueCat Shipyard 2026
-            award. Before that, I co-founded a Web3 studio where I shipped
-            DeFi protocols, publishing tools, and ran 10+ developer education
-            programs.
+            Hackathons are how I test ideas fast. In the past year I took first
+            place four times: Storewave and Kraterion in the Walrus and Sui
+            ecosystems, and Preplo and Just Add at RevenueCat&apos;s Shipyard and
+            Shipaton. Right now I&apos;m building{" "}
+            <a
+              href="https://duskwatch.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent underline decoration-accent/30 underline-offset-2 transition-colors hover:decoration-accent"
+            >
+              Duskwatch
+            </a>
+            , an iPhone app that tells on-call engineers what broke in their
+            DigitalOcean infrastructure and whether it can wait.
           </p>
           <p>
-            I&apos;m always building something new — whether it&apos;s a solo
-            product, a side project, or an idea I can&apos;t stop thinking
-            about. I also give back to the developer community through
-            bootcamps, hackathon mentoring, and technical writing on{" "}
+            Before going independent, I co-founded a Web3 studio where I led
+            engineering on DeFi protocols and publishing tools, and ran 10+
+            developer education programs. I still give back to the developer
+            community through hackathon mentoring and technical writing on{" "}
             <a
               href="https://medium.com/@razvanst"
               target="_blank"

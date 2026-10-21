@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt = "Razvan Statescu — Founder & Indie Hacker";
+export const alt = "Razvan Statescu — Product Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -84,7 +84,7 @@ export default async function Image() {
               letterSpacing: "0.05em",
             }}
           >
-            // founder &amp; indie hacker
+            // product engineer
           </p>
 
           <h1
@@ -107,7 +107,7 @@ export default async function Image() {
               fontWeight: 700,
             }}
           >
-            Founder and indie hacker building in public
+            Product engineer · 4× first-place hackathon winner
           </p>
 
           <div
@@ -117,7 +117,7 @@ export default async function Image() {
               marginTop: "24px",
             }}
           >
-            {["founder", "indie hacker", "build in public", "react native", "AI apps", "shipped solo"].map((keyword) => (
+            {["freelance", "own apps", "hackathons", "react native", "AI apps", "web3"].map((keyword) => (
               <div
                 key={keyword}
                 style={{
